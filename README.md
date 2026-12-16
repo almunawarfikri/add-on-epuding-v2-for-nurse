@@ -6,7 +6,9 @@ Userscript Tampermonkey untuk **perawat** di SmartPlus: memberi **notifikasi ber
 ## Fitur
 
 - 🏥 **Pilih ruangan** yang dipantau (bisa lebih dari satu), opsional dipersempit ke **nomor kamar**.
-- 🔔 **Lonceng di header hijau** SmartPlus (sebelah tombol power) dengan angka pesan belum dibaca.
+- 🔔 **Lonceng di header hijau** SmartPlus (di kiri kartu "Smartplus v2.6") dengan angka pesan belum dibaca.
+- 📥 **Hanya pesan dari luar ruangan** (Casemix / unit lain) yang dibunyikan. Chat dari Anda & rekan ruangan (Permintaan ACC, Coding Ulang, H-1) masuk tab **📤 Chat Keluar** lengkap dengan status *Menunggu balasan*.
+- 🔴 **Mode terus menyala** (opsional): lonceng berkedip, pop-up tidak hilang, suara berulang (bisa tiap 5 detik) selama pesan belum dibaca di KMKB Connect — dengan tombol 🔕 Senyap 10 menit.
 - 📱 **Pop-up ala notifikasi HP** di bawah lonceng: nama pasien, ruang · kamar · bed, pesan terakhir, tombol **Buka KMKB** — geser ke atas atau × untuk menutup.
 - 🔊 **Notifikasi suara** saat ada pesan baru — pilih jenis (Lonceng, Chime, Ding-dong, Alarm) dan volume, ada tombol **Tes**.
 - 🔁 **Pengingat berulang**: suara diulang tiap 30 dtk – 5 menit sampai notifikasi dilihat.
@@ -21,7 +23,7 @@ Userscript Tampermonkey untuk **perawat** di SmartPlus: memberi **notifikasi ber
 
    <https://raw.githubusercontent.com/almunawarfikri/add-on-epuding-v2-for-nurse/main/add-on-epuding-v2-for-nurse.user.js>
 
-3. Buka SmartPlus → klik ikon lonceng di header hijau (sebelah tombol power) → **⚙ Pengaturan** → centang ruangan Anda.
+3. Buka SmartPlus → klik ikon lonceng di header hijau (kiri kartu Smartplus) → **⚙ Pengaturan** → centang ruangan Anda.
 4. **Klik sekali di mana saja pada halaman** setelah dibuka — browser baru mengizinkan suara setelah ada interaksi.
 
 ## Catatan
