@@ -8,7 +8,7 @@ Userscript Tampermonkey untuk **perawat** di SmartPlus: memberi **notifikasi ber
 - 🏥 **Pilih ruangan** yang dipantau (bisa lebih dari satu), opsional dipersempit ke **nomor kamar**.
 - 🔔 **Lonceng di header hijau** SmartPlus (di kiri kartu "Smartplus v2.6") dengan angka pesan belum dibaca.
 - 📥 **Hanya pesan dari luar ruangan** (Casemix / unit lain) yang dibunyikan. Chat dari Anda & rekan ruangan (Permintaan ACC, Coding Ulang, H-1) masuk tab **📤 Chat Keluar** lengkap dengan status *Menunggu balasan*.
-- 🔴 **Terus berbunyi sampai pesan dibaca** (bawaan, bisa diubah): lonceng berkedip, pop-up tidak hilang, suara berulang (tiap 1 detik s.d. 5 menit, atau terus tanpa jeda) selama pesan belum dibaca di KMKB Connect — dengan tombol 🔕 Senyap 10 menit.
+- 🔴 **Terus berbunyi sampai pesan DIBACA** oleh akun yang login (thread dibuka di pop-up KMKB Connect / e-Ranap; membuka panel saja tidak cukup): lonceng berkedip, pop-up tidak hilang, suara berulang (tiap 1 detik s.d. 5 menit, atau terus tanpa jeda) selama pesan belum dibaca di KMKB Connect — dengan tombol 🔕 Senyap 10 menit.
 - 📱 **Pop-up ala notifikasi HP** di bawah lonceng: nama pasien, ruang · kamar · bed, pesan terakhir, tombol **Buka KMKB** — geser ke atas atau × untuk menutup.
 - 🔊 **Notifikasi suara** saat ada pesan baru — pilih jenis (Lonceng, Chime, Ding-dong, Nurse call, Alarm monitor pasien, Pager, Dering telepon, Alarm, Sirene, Cuit singkat) dan volume, ada tombol **Tes**.
 - 🔁 **Pengingat berulang**: suara diulang tiap 30 dtk – 5 menit sampai notifikasi dilihat.
