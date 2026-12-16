@@ -1,0 +1,35 @@
+# Add-on Epuding V2 for Nurse — Notifikasi KMKB Connect
+
+Userscript Tampermonkey untuk **perawat** di SmartPlus: memberi **notifikasi bersuara** bila ada pesan
+**KMKB Connect** baru untuk pasien di **ruangan yang dipilih**.
+
+## Fitur
+
+- 🏥 **Pilih ruangan** yang dipantau (bisa lebih dari satu), opsional dipersempit ke **nomor kamar**.
+- 🔔 **Notifikasi suara** saat ada pesan baru — pilih jenis (Lonceng, Chime, Ding-dong, Alarm) dan volume, ada tombol **Tes**.
+- 🔁 **Pengingat berulang**: suara diulang tiap 30 dtk – 5 menit sampai notifikasi dilihat.
+- 🪟 **Notifikasi desktop** (opsional) — tetap muncul walau browser diminimize.
+- 📋 Panel daftar pesan belum dibaca: nama pasien, ruang · kamar · bed, topik, pesan terakhir. Klik untuk membuka tab KMKB pasien di e-Ranap.
+- Banyak tab SmartPlus terbuka? Hanya satu tab yang berbunyi.
+
+## Pasang (sekali saja)
+
+1. Pasang ekstensi **Tampermonkey** di browser (Chrome / Edge).
+2. Buka tautan berikut, lalu klik **Install**:
+
+   <https://raw.githubusercontent.com/almunawarfikri/add-on-epuding-v2-for-nurse/main/add-on-epuding-v2-for-nurse.user.js>
+
+3. Buka SmartPlus → klik tombol lonceng biru di kanan bawah → **⚙ Pengaturan** → centang ruangan Anda.
+4. **Klik sekali di mana saja pada halaman** setelah dibuka — browser baru mengizinkan suara setelah ada interaksi.
+
+## Catatan
+
+- Biarkan minimal satu tab SmartPlus tetap terbuka (boleh di belakang) agar notifikasi berjalan.
+- Daftar pasien & ruangan diambil dari halaman Workspace KMKB; akun perawat perlu punya akses halaman tersebut.
+- Jumlah "belum dibaca" mengikuti user yang sedang login — membuka thread di KMKB Connect akan menghapusnya dari daftar.
+
+## Update otomatis
+
+Tampermonkey memeriksa versi baru secara berkala. Untuk memaksa: menu Tampermonkey → **Check for userscript updates**.
+
+> Kode pada file di repo ini sengaja di-obfuscate. Sumber asli dikelola privat oleh Tim Casemix.
