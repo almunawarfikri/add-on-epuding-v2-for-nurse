@@ -30,7 +30,8 @@ Userscript Tampermonkey untuk **perawat** di SmartPlus: memberi **notifikasi ber
 ## Catatan
 
 - Biarkan minimal satu tab SmartPlus tetap terbuka (boleh di belakang) agar notifikasi berjalan.
-- Daftar pasien & ruangan (bangsal) diambil dari halaman **Nurse Station → Dashboard** (Cost Control Ranap); cadangan: Workspace KMKB.
+- Hanya pasien **ranap aktif** di halaman **Nurse Station → Dashboard** (Cost Control Ranap) yang dipantau; daftar diperbarui tiap menit, pasien yang sudah pulang otomatis tidak dipantau lagi.
+- Tabel di halaman Dashboard otomatis menampilkan **semua pasien (Show All)**.
 - Jumlah "belum dibaca" mengikuti user yang sedang login — membuka thread di KMKB Connect akan menghapusnya dari daftar.
 
 ## Update otomatis
