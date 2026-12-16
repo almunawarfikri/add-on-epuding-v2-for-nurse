@@ -13,7 +13,8 @@ Userscript Tampermonkey untuk **perawat** di SmartPlus: memberi **notifikasi ber
 - 🔊 **Notifikasi suara** saat ada pesan baru — pilih jenis (Lonceng, Chime, Ding-dong, Alarm) dan volume, ada tombol **Tes**.
 - 🔁 **Pengingat berulang**: suara diulang tiap 30 dtk – 5 menit sampai notifikasi dilihat.
 - 🪟 **Notifikasi desktop** (opsional) — tetap muncul walau browser diminimize.
-- 📋 Panel daftar pesan belum dibaca: nama pasien, ruang · kamar · bed, topik, pesan terakhir. Klik untuk membuka tab KMKB pasien di e-Ranap.
+- 💬 **Pop-up KMKB Connect langsung di halaman** (tanpa pindah ke e-Ranap): klik notifikasi → thread terbuka, baca & balas pesan (Ctrl+Enter), buka topic / chat bebas baru. Pesan otomatis tertanda dibaca.
+- 📋 Panel daftar pesan: dikelompokkan per ruangan, ada kotak cari bila daftar panjang; nama pasien, ruang · kamar · bed, topik, pesan terakhir.
 - Banyak tab SmartPlus terbuka? Hanya satu tab yang berbunyi.
 
 ## Pasang (sekali saja)
