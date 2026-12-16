@@ -32,7 +32,7 @@ Userscript Tampermonkey untuk **perawat** di SmartPlus: memberi **notifikasi ber
 - Biarkan minimal satu tab SmartPlus tetap terbuka (boleh di belakang) agar notifikasi berjalan.
 - Hanya pasien **ranap aktif** di halaman **Nurse Station → Dashboard** (Cost Control Ranap) yang dipantau; daftar diperbarui tiap menit, pasien yang sudah pulang otomatis tidak dipantau lagi.
 - Tabel di halaman Dashboard otomatis menampilkan **semua pasien (Show All)**.
-- Tombol **KMKB Connect** di bawah Kamar/Bed setiap pasien: langsung buka pop-up KMKB Connect (pilih topic, mis. *Permintaan ACC*) tanpa pindah ke e-Ranap / KMKB SmartView — juga untuk pasien yang belum pernah punya thread. Ctrl+klik = buka e-Ranap.
+- Tombol **ACC** dan **H-1** di bawah Kamar/Bed setiap pasien: sekali klik langsung membuat (atau membuka bila sudah ada) topic *Permintaan ACC* / *Pasien H-1 / Siap Pulang Esok*, lalu pop-up KMKB Connect terbuka dengan kolom pesan siap diketik — tanpa pindah ke e-Ranap / KMKB SmartView.
 - Tanda KMKB di baris Dashboard (angka belum dibaca & *Unread total*) ikut diperbarui otomatis setelah pesan dibaca lewat pop-up add-on atau ada pesan baru — tanpa perlu reload.
 - Jumlah "belum dibaca" mengikuti user yang sedang login — membuka thread di KMKB Connect akan menghapusnya dari daftar.
 
